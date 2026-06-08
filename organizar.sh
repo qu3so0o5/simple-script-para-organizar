@@ -1,10 +1,10 @@
 #! /bin/bash
 ruta="${HOME}/Descargas"
-declare -a dir=("doc" "img" "otro" "progrmas" "videos")
+declare -a dir=("doc" "img" "otro" "programas" "videos")
 
 cd "$ruta" || exit
 
-for d in "${dir}";do
+for d in "${dir[@]}";do
     if [[ -e "$d" ]];then
         echo "[+]la carpeta ${d} ya existe."
     else
