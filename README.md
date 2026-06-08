@@ -20,7 +20,7 @@ Un script simple, corto y eficiente para mantener tu carpeta de **Descargas** im
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [https://github.com/qu3so0o5/simple-script-para-organizar.git](https://github.com/qu3so0o5/simple-script-para-organizar.git)
+git clone https://github.com/qu3so0o5/simple-script-para-organizar.git
 cd simple-script-para-organizar
 chmod +x organizar.sh
 ./organizar.sh
